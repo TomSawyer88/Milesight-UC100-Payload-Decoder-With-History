@@ -52,8 +52,7 @@ function decodeUplink(input) {
     return {
         data: {
             isHistory: isHistory,
-            HistoricDate: historicDate,
-            dexmaSettings: dexmaSettings,
+            HistoricDate: historicDate,          
             res: res
         }
     };
